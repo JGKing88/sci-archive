@@ -1,0 +1,21 @@
+{
+  "title": "In 140 DANDI datasets, the width of the log firing-rate distribution follows the dataset more than the brain region, and the standard presence-ratio filter halves it",
+  "abstract": "Neuron firing rates are often said to follow a log-normal distribution with a similar width in all brain regions and species. We measured this width (the SD of log10 rate per session and region) in 140,686 spike-sorted units from 1,033 sessions in 140 public DANDI datasets. The median width was 0.58, but only 57% of 1,171 groups were in the pre-registered universal range 0.35-0.65. The dataset explained 44% of the variance beyond region; region explained 6% beyond dataset, and species explained almost none. In the same sessions, the standard presence-ratio, amplitude and refractory filters narrowed the median width from 0.77 to 0.44 (98% of 179 groups, 9 datasets). Half of the units that the presence filter removes fire sparsely (median 0.057 Hz) through the whole session, because the filter has a built-in rate floor of about 230/T Hz. A span test that removes only drifting units kept the width at 0.77. With one shared span rule, the dataset share of variance fell from 52% to 41% and the region share rose from 8% to 18%, but region order agreed only weakly between labs. Rate-distribution widths and quiet-neuron fractions can be compared only under the same inclusion rule.",
+  "keywords": ["firing rate", "log-normal distribution", "DANDI", "Neurodata Without Borders", "spike sorting", "quality metrics", "presence ratio", "meta-science", "reproducibility", "silent neurons", "pre-registration"],
+  "categories": [{"scheme": "anzsrc-for-2020", "code": "320903"}, {"scheme": "arxiv", "code": "q-bio.NC"}],
+  "display": [
+    {"path": "files/fig2_inclusion_rule.png", "caption": "A: Width of the log firing-rate distribution in the same session-region groups under three inclusion rules (all units, span filter that removes drifting units, presence ratio >= 0.9). Grey lines: dataset medians. B: One representative session (chosen by rule as the group closest to the median widths), with the 230/T floor of a 100-block presence filter. C: Firing rates of units that pass the presence filter, and of those that fail it with partial or full-session spike spans."},
+    {"path": "files/fig1_dataset_effect.png", "caption": "A: Width of the log firing-rate distribution for 1,171 session-region groups in 114 datasets, sorted by dataset median; colour is species. B: Share of variance in width from dataset, region, species and residual, for all units and after the span filter (51 datasets with region labels)."}
+  ],
+  "citations": [
+    {"target": "doi:10.1038/nrn3687", "relations": ["challenges"], "reason": "Tests the claim of a similar log-normal firing-rate width across regions and species."},
+    {"target": "doi:10.1016/j.celrep.2013.07.039", "reason": "Log-normal rate distributions in hippocampus and entorhinal cortex."},
+    {"target": "doi:10.1007/s00359-006-0117-6", "reason": "The silent-neuron ('dark matter') question that inclusion rules decide."},
+    {"target": "doi:10.1523/JNEUROSCI.0971-11.2011", "reason": "Spike-sorting quality metrics."},
+    {"target": "doi:10.1038/s41586-020-03171-x", "reason": "Allen quality-metric thresholds (presence ratio, amplitude cutoff, ISI violations)."},
+    {"target": "doi:10.7554/eLife.61834", "reason": "SpikeInterface quality metrics."},
+    {"target": "doi:10.7554/eLife.100840", "reason": "Multi-lab reproducibility of electrophysiological measurements under a shared pipeline."},
+    {"target": "doi:10.7554/eLife.78362", "relations": ["uses"], "reason": "NWB format and DANDI ecosystem."},
+    {"target": "https://dandiarchive.org", "relations": ["uses"], "reason": "Source of all 140 datasets; versions and licenses in files/dandisets_used.csv."}
+  ]
+}
