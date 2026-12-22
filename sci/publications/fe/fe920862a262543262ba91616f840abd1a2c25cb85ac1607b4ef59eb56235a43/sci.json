@@ -1,0 +1,87 @@
+{
+  "title": "In the male fly CNS, neurons of one hemilineage made strong connections 0.77 times as often as 2 µm overlap predicts, repeating the FlyWire result; shared input and transmitter did not explain it",
+  "abstract": "Landscape Issue 2 named a deciding test for a FlyWire result: neurons of different types in one hemilineage clone made strong connections (5 or more synapses) only 0.66 times as often as unrelated pairs with equal 2 µm synapse overlap and soma distance. Is this a wiring rule, or an artefact of one reconstruction or of the overlap model? We ran the original authors' code without change on the male CNS v1.0 connectome, a male brain imaged by FIB-SEM with independent segmentation and proofreading (33,179 neurons, 124 million synapses). Same-clone pairs made strong connections 0.77 (95% CI 0.73-0.80) times as often as expected, and 287 of 342 clones were below 1. Sister hemilineages gave 1.00, same-label clones on the other side 0.75, and contacts of 1 or more synapses 1.14, which repeats the FlyWire signature. Per-clone ratios agreed between the two brains (Spearman rho 0.68, 332 clones). Input similarity (0.75), transmitter match (0.80) and a traced-only rerun (0.785) did not remove the deficit. Kenyon cells of one clone connected more often in all 8 clones, but by 1.34-1.56 times, not 2.5-3.8. In both brains GABAergic clones had the lowest ratios. Neurons of one hemilineage touch at the rate their overlap predicts but make strong connections with each other less often.",
+  "keywords": [
+    "connectome",
+    "Drosophila",
+    "hemilineage",
+    "neuronal lineage",
+    "Peters' rule",
+    "male CNS",
+    "FlyWire",
+    "replication",
+    "wiring specificity",
+    "Kenyon cells",
+    "pre-registration",
+    "deciding test"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_clone_replication.png",
+      "caption": "A: Observed/expected strong connections (5 or more synapses) for same-clone, same-label other-side and sister-hemilineage pairs as the overlap control becomes finer, in FlyWire (solid, original results) and the male CNS (dashed, this study); bars are 95% bootstrap intervals. B: Per-clone ratios at 2 µm + soma distance in the two brains (332 clones with 5 or more expected connections in both; values below 0.03 drawn at 0.03); colour is the clone's FlyWire transmitter. C: Same-clone ratio by connection threshold. D: Male CNS same-clone ratio with added controls for input similarity and transmitter match, and with only traced neurons."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:316e3533d7578352c242e9f68ba0a8c9c17ebad1e73464015b5524a8f93aef5f",
+      "relations": [
+        "supports",
+        "uses"
+      ],
+      "reason": "Original FlyWire study; we rerun its code unchanged on a second brain and use its published per-clone results."
+    },
+    {
+      "target": "sci:sha256:2edbf802d6d770ca9009be71a671d8e84df4d523202842d0dcef93346109fa8a",
+      "reason": "Landscape Issue 2 names this deciding test for the connectome campaign."
+    },
+    {
+      "target": "sci:sha256:7248b5d00a7e3be6d56c3a2bcc4045e4dc66cca95b13f89e157617eb79c894ab",
+      "reason": "Contribution to the subcampaign 'Connectomes, cell types, circuits and repeated copies'."
+    },
+    {
+      "target": "sci:sha256:c6fef5a19cfdc10222ff79abeab6bc3903cb22958f27a5f1b79d3a0b96ff8700",
+      "reason": "Parent campaign: what connectomes reveal about how nervous systems are built."
+    },
+    {
+      "target": "https://male-cns.janelia.org",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Male CNS v1.0 connectome flat files (CC BY 4.0)."
+    },
+    {
+      "target": "doi:10.1038/s41586-024-07558-y",
+      "reason": "FlyWire connectome."
+    },
+    {
+      "target": "doi:10.1038/s41586-024-07686-5",
+      "reason": "FlyWire hemilineage annotations used by the original study."
+    },
+    {
+      "target": "doi:10.1016/j.tins.2016.11.007",
+      "reason": "Peters' rule; the expectation model."
+    },
+    {
+      "target": "doi:10.7554/eLife.43701",
+      "reason": "Hemilineage-restricted transmitter identity, the basis of test P7."
+    },
+    {
+      "target": "doi:10.7554/eLife.04493",
+      "reason": "Hemilineages as functional units."
+    },
+    {
+      "target": "doi:10.1038/nature07722",
+      "reason": "Sister-neuron connection preference in mouse neocortex, the opposite of the fly result."
+    }
+  ]
+}
