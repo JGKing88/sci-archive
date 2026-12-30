@@ -1,0 +1,97 @@
+{
+  "title": "In two fly nerve cords, same-hemilineage neurons on one side made strong connections 0.82–0.88 times as often as 2 µm overlap predicts, also across segments; left–right mirror copies did not",
+  "abstract": "In two fly brains, neurons of one hemilineage clone make strong connections (5 or more synapses) less often than their 2 µm synapse overlap predicts (FlyWire 0.66, male CNS 0.77). We tested this rule in two independent male nerve-cord connectomes, the male CNS v1.0 nerve cord (12,451 neurons) and MANC v1.0 (12,725 neurons), with the original authors' code and pre-registered predictions. In the nerve cord the same hemilineages repeat in three thoracic segments, and each copy comes from a different neuroblast. Same-clone pairs gave 0.85 (0.77-0.93) and 0.88 (0.80-0.98), and contacts of 1 or more synapses were not reduced (1.13, 1.09). Same-label pairs on the same side in another segment, which share identity but not a neuroblast, gave 0.82 and 0.84. Sister hemilineages gave 1.00 and 0.99. Left-right mirror copies in the same segment gave 1.00 and 1.02, unlike the brain (0.70, 0.75), and this did not depend on midline crossing. Per-clone ratios agreed between the two nerve cords (Spearman rho 0.82, 171 clones). The deficit thus follows hemilineage identity on one side, not a shared neuroblast, and mirror partners that share transmitter and cell type are exempt.",
+  "keywords": [
+    "connectome",
+    "Drosophila",
+    "ventral nerve cord",
+    "hemilineage",
+    "neuronal lineage",
+    "serial homology",
+    "Peters' rule",
+    "MANC",
+    "male CNS",
+    "wiring specificity",
+    "replication",
+    "pre-registration"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_vnc.png",
+      "caption": "A: Observed/expected strong connections (5 or more synapses, 2 µm + soma distance) by relation in two brains (FlyWire, male CNS; earlier studies) and two nerve cords (male CNS, MANC; this study); lines are 95% bootstrap intervals over hemilineage labels. B: Per-clone ratios (label, side, segment) in the two nerve cords. C: Ratio by connection threshold for same-clone, same-label other-segment and same-label other-side pairs. D: Exploratory: same-label other-side ratio by the clone's share of output on the other side (terciles), in the male CNS brain and both nerve cords."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:316e3533d7578352c242e9f68ba0a8c9c17ebad1e73464015b5524a8f93aef5f",
+      "relations": [
+        "supports",
+        "uses"
+      ],
+      "reason": "Original FlyWire brain study; its code is run unchanged on two nerve cords."
+    },
+    {
+      "target": "sci:sha256:fe920862a262543262ba91616f840abd1a2c25cb85ac1607b4ef59eb56235a43",
+      "relations": [
+        "supports",
+        "uses"
+      ],
+      "reason": "Male CNS brain replication; its brain results are compared here."
+    },
+    {
+      "target": "sci:sha256:2edbf802d6d770ca9009be71a671d8e84df4d523202842d0dcef93346109fa8a",
+      "reason": "Landscape Issue 2 deciding test for the connectome campaign."
+    },
+    {
+      "target": "sci:sha256:7248b5d00a7e3be6d56c3a2bcc4045e4dc66cca95b13f89e157617eb79c894ab",
+      "reason": "Contribution to the subcampaign 'Connectomes, cell types, circuits and repeated copies'."
+    },
+    {
+      "target": "sci:sha256:c6fef5a19cfdc10222ff79abeab6bc3903cb22958f27a5f1b79d3a0b96ff8700",
+      "reason": "Parent campaign on what connectomes reveal about how nervous systems are built."
+    },
+    {
+      "target": "doi:10.7554/eLife.97769",
+      "relations": [
+        "uses"
+      ],
+      "reason": "MANC connectome."
+    },
+    {
+      "target": "doi:10.7554/eLife.97766",
+      "relations": [
+        "uses"
+      ],
+      "reason": "MANC hemilineage and cell-type annotations."
+    },
+    {
+      "target": "https://male-cns.janelia.org",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Male CNS v1.0 connectome flat files (CC BY 4.0)."
+    },
+    {
+      "target": "doi:10.7554/eLife.04493",
+      "reason": "Hemilineages as the functional ground plan of the nerve cord."
+    },
+    {
+      "target": "doi:10.7554/eLife.13399",
+      "reason": "Lineage naming and adult-larval lineage correspondence."
+    },
+    {
+      "target": "doi:10.7554/eLife.43701",
+      "reason": "Hemilineage-restricted transmitter identity."
+    }
+  ]
+}
